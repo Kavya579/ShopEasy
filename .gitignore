@@ -1,0 +1,29 @@
+# Python virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Django
+*.log
+db.sqlite3
+
+# Media
+media/
+
+# React
+dist/
+build/
+
+# VS Code
+.vscode/
