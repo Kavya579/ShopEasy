@@ -615,8 +615,4 @@ https://github.com/Kavya579/ShopEasy
 
 <p align="center">
 
-## ⭐ If you like this project, consider giving it a star!
 
-### Built with ❤️ using React.js + Django
-
-</p>
